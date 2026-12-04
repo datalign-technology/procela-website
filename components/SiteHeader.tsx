@@ -19,6 +19,7 @@ export default function SiteHeader() {
           <Link href="/tour">Tour</Link>
           <Link href="/integrations">Integrations</Link>
           <Link href="/pricing">Pricing</Link>
+          <Link href="/partners">Partners</Link>
           <div className="nav-dropdown">
             <Link className="nav-dropdown-trigger" href="/resources" aria-haspopup="true">
               Resources

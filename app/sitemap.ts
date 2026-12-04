@@ -12,6 +12,7 @@ const ROUTES = [
   "/pricing",
   "/download",
   "/pilot",
+  "/partners",
   "/security",
   "/resources",
   "/resources/guides",
