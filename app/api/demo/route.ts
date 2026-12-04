@@ -106,6 +106,18 @@ function replyConfig(intent: string, downloadToken?: string): ReplyConfig {
           { label: "Take the interactive tour", href: `${S}/tour` },
         ],
       };
+    case "partner":
+      return {
+        subject: "Thanks for your interest in the Procela Partner Program",
+        heading: "Thanks for your interest in partnering",
+        intro:
+          "We've received your application and a member of our partnerships team will reach out shortly to talk through how we'd work together. In the meantime, a few things you might find useful:",
+        links: [
+          { label: "Explore the platform", href: `${S}/platform` },
+          { label: "Take the interactive tour", href: `${S}/tour` },
+          { label: "Security & deployment", href: `${S}/security` },
+        ],
+      };
     default: // demo
       return {
         subject: "Thanks for requesting a Procela demo",
@@ -183,6 +195,8 @@ export async function POST(req: Request) {
   const message = String(data.message ?? "").trim();
   const intent = String(data.intent ?? "demo").trim() || "demo";
   const resource = String(data.resource ?? "").trim();
+  const partnerType = String(data.partnerType ?? "").trim();
+  const website = String(data.website ?? "").trim();
   const INTENT_LABELS: Record<string, string> = {
     demo: "Demo",
     pilot: "Pilot",
@@ -190,6 +204,7 @@ export async function POST(req: Request) {
     scorecard: "Scorecard",
     "value-model": "Value model",
     eval: "Evaluation",
+    partner: "Partner",
   };
   const label = INTENT_LABELS[intent] ?? "Demo";
   // Honeypot: bots fill this hidden field. Silently accept and drop.
@@ -235,6 +250,8 @@ export async function POST(req: Request) {
       deployment,
       industry,
       message,
+      partnerType,
+      website,
     });
   } catch (err) {
     console.error("Lead persistence failed:", err);
@@ -259,11 +276,13 @@ export async function POST(req: Request) {
   const textBody = [
     `Request type: ${label}`,
     resource ? `Resource: ${resource}` : null,
+    partnerType ? `Partnership type: ${partnerType}` : null,
     `Name: ${name}`,
     role ? `Role: ${role}` : null,
     `Email: ${email}`,
     phone ? `Phone: ${phone}` : null,
     `Company: ${company}`,
+    website ? `Website: ${website}` : null,
     companySize ? `Company size: ${companySize}` : null,
     industry ? `Industry: ${industry}` : null,
     deployment ? `Deployment: ${deployment}` : null,
@@ -278,11 +297,13 @@ export async function POST(req: Request) {
   const htmlBody =
     `<h2>New ${label.toLowerCase()} request</h2>` +
     (resource ? `<p><strong>Resource:</strong> ${escapeHtml(resource)}</p>` : "") +
+    (partnerType ? `<p><strong>Partnership type:</strong> ${escapeHtml(partnerType)}</p>` : "") +
     `<p><strong>Name:</strong> ${escapeHtml(name)}` +
     row("Role", role) +
     `<br><strong>Email:</strong> ${escapeHtml(email)}` +
     row("Phone", phone) +
     `<br><strong>Company:</strong> ${escapeHtml(company)}` +
+    row("Website", website) +
     row("Company size", companySize) +
     row("Industry", industry) +
     row("Deployment", deployment) +

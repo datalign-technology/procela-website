@@ -18,6 +18,9 @@ export type Lead = {
   deployment?: string;
   industry?: string;
   message?: string;
+  // Partner-program submissions (intent "partner")
+  partnerType?: string;
+  website?: string;
 };
 
 // Persistence sinks are optional and independent — turn on either, both, or

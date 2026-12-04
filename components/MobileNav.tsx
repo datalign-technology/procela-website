@@ -11,6 +11,7 @@ const LINKS = [
   { href: "/tour", label: "Tour" },
   { href: "/integrations", label: "Integrations" },
   { href: "/pricing", label: "Pricing" },
+  { href: "/partners", label: "Partners" },
   { href: "/resources", label: "Resources" },
 ];
 
