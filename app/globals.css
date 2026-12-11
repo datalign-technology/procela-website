@@ -33,8 +33,8 @@
   --sans: var(--font-inter), "Inter", system-ui, sans-serif;
   --display: var(--font-display), "Space Grotesk", var(--sans);
   --mono: var(--font-mono), "JetBrains Mono", monospace;
-  /* brand tile-grid motif for dark bands */
-  --tile-motif: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='44' height='44'%3E%3Cg fill='%23ffffff' fill-opacity='0.05'%3E%3Crect x='7' y='9' width='9' height='6' rx='2'/%3E%3Crect x='19' y='9' width='17' height='6' rx='2'/%3E%3Crect x='7' y='22' width='9' height='6' rx='2'/%3E%3Crect x='19' y='22' width='17' height='6' rx='2'/%3E%3C/g%3E%3C/svg%3E");
+  /* brand connected-nodes motif for dark bands (the "one connected model" story) */
+  --tile-motif: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='90' height='90'%3E%3Cg stroke='%2370c090' stroke-opacity='0.14' stroke-width='1'%3E%3Cline x1='12' y1='18' x2='60' y2='40'/%3E%3Cline x1='60' y1='40' x2='30' y2='74'/%3E%3Cline x1='60' y1='40' x2='84' y2='12'/%3E%3C/g%3E%3Cg fill='%2370c090' fill-opacity='0.5'%3E%3Ccircle cx='12' cy='18' r='2'/%3E%3Ccircle cx='60' cy='40' r='2.4'/%3E%3Ccircle cx='30' cy='74' r='2'/%3E%3Ccircle cx='84' cy='12' r='1.8'/%3E%3C/g%3E%3C/svg%3E");
 }
 
 /* Display typeface for headings */
