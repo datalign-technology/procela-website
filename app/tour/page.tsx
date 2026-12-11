@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/tour" },
   title: "Product tour — Procela",
   description:
-    "Watch a short, silent product tour of Procela — from business process to trusted data: define processes, connect data, find gaps, ask questions, and certify ownership. Or step through the screens yourself.",
+    "Watch a narrated product tour of Procela — from business process to trusted data: the governance council scorecard, process ownership and RACI, classified data and lineage, gap detection, a tamper-evident audit log, and safe AI-agent access. Or step through the screens yourself.",
 };
 
 export default function TourPage() {
@@ -22,9 +22,9 @@ export default function TourPage() {
           <span className="hero-eyebrow">Product tour</span>
           <h1>From business process to trusted data</h1>
           <p>
-            A quick, silent walk through Procela — define processes, connect data,
-            find gaps, ask questions in plain English, and certify ownership. It
-            plays on a loop; no sound needed. Prefer to go at your own pace? Step
+            A guided, narrated walkthrough of Procela — from processes and ownership
+            to classified data, lineage, gap detection, a tamper-evident audit log,
+            and safe AI-agent access. Press play, or go at your own pace and step
             through the screens yourself below.
           </p>
         </div>
@@ -34,18 +34,20 @@ export default function TourPage() {
         <div className="section-inner">
           <div className="tour-video">
             <video
-              autoPlay
-              muted
-              loop
               playsInline
               controls
               controlsList="nodownload"
               preload="metadata"
               poster="/tour/Procela_Product_Tour_poster.jpg"
-              aria-label="Procela product tour: define processes, connect data, find gaps, certify data"
+              aria-label="Procela product tour — a narrated walkthrough of the platform"
             >
-              <source src="/tour/Procela_Product_Tour.webm" type="video/webm" />
               <source src="/tour/Procela_Product_Tour.mp4" type="video/mp4" />
+              <track
+                kind="captions"
+                src="/tour/Procela_Product_Tour.vtt"
+                srcLang="en"
+                label="English"
+              />
             </video>
           </div>
           <div className="tour-video-actions">
@@ -55,7 +57,7 @@ export default function TourPage() {
               target="_blank"
               rel="noopener noreferrer"
             >
-              Watch the full walkthrough →
+              Watch on YouTube →
             </a>
           </div>
         </div>
