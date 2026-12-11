@@ -3,7 +3,7 @@ import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
 import CtaBand from "@/components/CtaBand";
 import ProductTour from "@/components/ProductTour";
-import { TRAINING_PLAYLIST_URL } from "@/lib/site";
+import { TOUR_VIDEO_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/tour" },
@@ -53,7 +53,7 @@ export default function TourPage() {
           <div className="tour-video-actions">
             <a
               className="btn-outline-lg"
-              href={TRAINING_PLAYLIST_URL}
+              href={TOUR_VIDEO_URL}
               target="_blank"
               rel="noopener noreferrer"
             >

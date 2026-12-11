@@ -17,3 +17,6 @@ export const SOCIAL_LINKS = {
 // linked from the Resources menu and page.
 export const TRAINING_PLAYLIST_URL =
   "https://www.youtube.com/playlist?list=PLYvn3NTia0b0";
+
+// The narrated product tour on YouTube, mirrored by the embedded video on /tour.
+export const TOUR_VIDEO_URL = "https://youtu.be/UlAM2iBkyQg";
