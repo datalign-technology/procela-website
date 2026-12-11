@@ -1,0 +1,191 @@
+WEBVTT
+
+00:00:00.725 --> 00:00:04.372
+Most data governance tools start with a catalog of tables.
+
+00:00:04.372 --> 00:00:09.213
+Procela starts somewhere different with the work your business actually does,
+
+00:00:09.213 --> 00:00:11.350
+and the people accountable for it.
+
+00:00:11.350 --> 00:00:15.877
+Here's a quick tour of how Procela brings your processes, systems, data,
+
+00:00:15.877 --> 00:00:20.970
+and owners into one governed model deployed entirely inside your own environment.
+
+00:00:22.470 --> 00:00:26.832
+Let's start where your governance council starts: the scorecard.
+
+00:00:26.832 --> 00:00:32.012
+Four measures tier-one coverage, classification, open issues, and exceptions
+
+00:00:32.012 --> 00:00:36.442
+are derived automatically from live data, not typed into a slide.
+
+00:00:36.442 --> 00:00:40.122
+Every division rolls up to a single enterprise number,
+
+00:00:40.122 --> 00:00:44.484
+with a verdict and a short narrative you can publish each month.
+
+00:00:44.484 --> 00:00:49.459
+When something's off target, the board sees exactly what needs a decision
+
+00:00:49.459 --> 00:00:54.843
+and the value drivers below turn governance into leading indicators: ownership,
+
+00:00:54.843 --> 00:00:57.161
+certified coverage, and open risk.
+
+00:00:58.661 --> 00:01:01.707
+Behind that scorecard is one connected model.
+
+00:01:01.707 --> 00:01:07.326
+The enterprise view shows your processes, systems, data assets, domains, and people
+
+00:01:07.326 --> 00:01:10.779
+linked together, not scattered across spreadsheets.
+
+00:01:10.779 --> 00:01:14.977
+You can follow any thread: from a person to the data they own,
+
+00:01:14.977 --> 00:01:18.294
+from a system to the processes that depend on it.
+
+00:01:18.294 --> 00:01:21.544
+It's your whole governance program, at a glance.
+
+00:01:23.044 --> 00:01:28.076
+Governance in Procela is anchored to how the business actually runs.
+
+00:01:28.076 --> 00:01:33.404
+The process catalog maps value streams down to processes, sub-processes,
+
+00:01:33.404 --> 00:01:37.770
+and activities each with a named owner, a responsible role,
+
+00:01:37.770 --> 00:01:40.433
+and the systems and data it touches.
+
+00:01:40.433 --> 00:01:44.725
+Governance grounded in real work, not an abstract diagram.
+
+00:01:46.225 --> 00:01:50.944
+Your data is organized into domains each with an owner, its stewards,
+
+00:01:50.944 --> 00:01:52.517
+and a criticality tier.
+
+00:01:52.517 --> 00:01:56.484
+And Procela flags the domains that have no owner assigned,
+
+00:01:56.484 --> 00:01:59.835
+so accountability gaps surface instead of hiding.
+
+00:02:01.335 --> 00:02:06.623
+Every data asset lives in one registry with a sensitivity classification,
+
+00:02:06.623 --> 00:02:11.983
+a governance tier, a named owner, and the quality rules that read over it.
+
+00:02:11.983 --> 00:02:17.053
+Assets are discovered automatically through metadata-only connections,
+
+00:02:17.053 --> 00:02:18.285
+or added by hand.
+
+00:02:18.285 --> 00:02:23.283
+And when something needs attention unmapped, unowned, or unclassified
+
+00:02:23.283 --> 00:02:25.890
+Procela tells you, right at the top.
+
+00:02:27.390 --> 00:02:33.081
+Lineage shows how data moves between your systems as a table, or a directed graph
+
+00:02:33.081 --> 00:02:36.384
+with the flow type and frequency on every edge.
+
+00:02:36.384 --> 00:02:40.599
+Map it yourself, or import it straight from a dbt Cloud job.
+
+00:02:40.599 --> 00:02:45.728
+One audit-ready picture of where your data comes from, and where it goes.
+
+00:02:47.228 --> 00:02:49.160
+Accountability is explicit.
+
+00:02:49.160 --> 00:02:54.453
+The RACI matrix shows, for every process, who is responsible, accountable,
+
+00:02:54.453 --> 00:02:56.098
+consulted, and informed
+
+00:02:56.098 --> 00:03:01.105
+built automatically from the owners and roles you've already assigned.
+
+00:03:01.105 --> 00:03:03.894
+No more guessing who signs off on what.
+
+00:03:05.394 --> 00:03:11.666
+Procela continuously reads across the catalog and surfaces what isn't governed yet
+
+00:03:11.666 --> 00:03:17.019
+ungoverned assets, unowned domains, orphaned assets, unassigned people
+
+00:03:17.019 --> 00:03:18.931
+each triaged by severity.
+
+00:03:18.931 --> 00:03:23.367
+So your council always knows exactly what to work on next.
+
+00:03:24.867 --> 00:03:27.651
+And if it happened, it's on the record.
+
+00:03:27.651 --> 00:03:30.007
+Every classification, assignment,
+
+00:03:30.007 --> 00:03:35.718
+and policy change is captured in a tamper-evident log, tied to a named principal
+
+00:03:35.718 --> 00:03:36.575
+human or AI.
+
+00:03:36.575 --> 00:03:40.645
+Audit prep stops being a fire drill, and becomes a query.
+
+00:03:42.145 --> 00:03:47.934
+Finally, Procela opens your governed catalog to the AI agents your teams already use
+
+00:03:47.934 --> 00:03:48.417
+safely.
+
+00:03:48.417 --> 00:03:51.174
+Turn on a Model Context Protocol server,
+
+00:03:51.174 --> 00:03:56.550
+and agents can query your catalog and make audited changes where you allow it.
+
+00:03:56.550 --> 00:04:01.512
+It's opt-in per tenant, every agent gets a revocable, role-capped token,
+
+00:04:01.512 --> 00:04:05.785
+it reads metadata only, and every call lands in the audit log.
+
+00:04:07.285 --> 00:04:12.527
+That's Procela one governed model for your processes, systems, data,
+
+00:04:12.527 --> 00:04:14.686
+and the people who own them.
+
+00:04:14.686 --> 00:04:17.923
+Every asset owned, every figure traceable,
+
+00:04:17.923 --> 00:04:21.161
+deployed entirely within your environment.
+
+00:04:21.161 --> 00:04:24.552
+See it on your own data, at procela dot A-I.
+
