@@ -19,4 +19,4 @@ export const TRAINING_PLAYLIST_URL =
   "https://www.youtube.com/playlist?list=PLYvn3NTia0b0";
 
 // The narrated product tour on YouTube, mirrored by the embedded video on /tour.
-export const TOUR_VIDEO_URL = "https://youtu.be/UlAM2iBkyQg";
+export const TOUR_VIDEO_URL = "https://youtu.be/_tJFe031OoE";
