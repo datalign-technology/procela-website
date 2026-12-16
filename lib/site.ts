@@ -13,10 +13,11 @@ export const SOCIAL_LINKS = {
   youtube: "https://www.youtube.com/channel/UCrLP6NGaOXMBEBsvHZ5u9Fw",
 } as const;
 
-// The Procela Training playlist on YouTube — a getting-started video series,
-// linked from the Resources menu and page.
-export const TRAINING_PLAYLIST_URL =
-  "https://www.youtube.com/playlist?list=PLYvn3NTia0b0";
+// Where the "training series" links point (Resources menu, Resources page,
+// updates banner, download page). The getting-started videos live on the
+// Procela YouTube channel; point at the channel until a dedicated playlist
+// exists, then swap this for the playlist URL.
+export const TRAINING_PLAYLIST_URL = SOCIAL_LINKS.youtube;
 
 // The narrated product tour on YouTube, mirrored by the embedded video on /tour.
 export const TOUR_VIDEO_URL = "https://youtu.be/_tJFe031OoE";
