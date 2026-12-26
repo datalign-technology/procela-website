@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/platform" },
   title: "Platform — Procela",
   description:
-    "Business-process-first governance that connects processes, systems, data and owners — a process catalog, stewardship and RACI, recorded policies and controls — and stands up an audit-ready baseline in under 30 days, connecting to your sources without moving your data.",
+    "Business-process-first governance that connects processes, systems, data and owners — a process catalog, stewardship and RACI, recorded policies and controls, and AI System governance (EU AI Act risk tiers, NIST AI RMF and ISO/IEC 42001 coverage) — standing up an audit-ready baseline in under 30 days, connecting to your sources without moving your data.",
 };
 
 const PILLARS: { icon: IconName; kicker: string; title: string; body: string }[] = [
@@ -177,6 +177,29 @@ const MCP_SAFEGUARDS = [
   },
 ];
 
+const AI_GOVERNANCE = [
+  {
+    kicker: "AI Systems registry",
+    title: "Every model, LLM and agent system, catalogued",
+    body: "Register each AI system as a first-class governed asset — model card, provider and version, an owner and steward, and a deployment lifecycle stage. The same registry you run for data, now for the AI that reads and writes it.",
+  },
+  {
+    kicker: "EU AI Act risk tiering",
+    title: "Tier the risk, gate production",
+    body: "Assign each system a risk tier — Unacceptable, High, Limited, or Minimal — and move it along a Dev → Staging → Production ladder. A governance gate blocks promotion to production until the controls are in place.",
+  },
+  {
+    kicker: "Framework coverage",
+    title: "NIST AI RMF and ISO/IEC 42001, mapped",
+    body: "Map each system's governance controls to specific framework requirements and read per-framework coverage right on the model card — so an audit against NIST AI RMF or ISO 42001 becomes a query, not a scramble.",
+  },
+  {
+    kicker: "Evaluations & incidents",
+    title: "Track drift, record what goes wrong",
+    body: "Keep a history of evaluation runs with score sparklines to catch drift, and record incidents as real governance issues — severity, assignee, and audit trail — linked to the system that caused them.",
+  },
+];
+
 export default function PlatformPage() {
   return (
     <>
@@ -292,6 +315,66 @@ export default function PlatformPage() {
               <BrowserFrame src={row.src} alt={row.alt} />
             </div>
           ))}
+        </div>
+      </section>
+
+      <hr className="divider" />
+
+      <section className="section">
+        <div className="section-inner">
+          <span className="eyebrow">AI System governance</span>
+          <h2 className="section-title">Govern the AI in your estate, as rigorously as your data</h2>
+          <p className="section-body">
+            The AI systems you deploy are assets too — with owners, risk, and
+            obligations under emerging regulation. Procela governs your models, LLMs
+            and agent systems in the same program as your data: registered,
+            risk-tiered, certified, and evidenced against the frameworks your auditors
+            ask about.
+          </p>
+
+          <div className="product-row">
+            <div className="product-copy">
+              <span className="product-kicker">AI Systems registry</span>
+              <h3>Your AI systems as first-class governed assets</h3>
+              <p>
+                A Data &rarr; AI Systems catalog registers every model and agent
+                system with its model-card content, owner, lifecycle stage, and EU AI
+                Act risk tier — so the AI in your estate is as visible and accountable
+                as the data it runs on.
+              </p>
+            </div>
+            <BrowserFrame
+              src="/screenshots/ai-systems.webp"
+              alt="Procela AI Systems registry listing governed models, LLMs and agent systems with their kind, provider, version, lifecycle stage, EU AI Act risk tier, and owner."
+            />
+          </div>
+
+          <div className="product-row reverse">
+            <div className="product-copy">
+              <span className="product-kicker">Model card &amp; certification</span>
+              <h3>A governed model card for every system</h3>
+              <p>
+                Each system&apos;s detail page is its living model card — intended use,
+                limitations, the responsible owner and steward, framework coverage,
+                evaluation history, and a reviewed certification an owner requests and a
+                CDO approves. Promotion to production is gated on it.
+              </p>
+            </div>
+            <BrowserFrame
+              src="/screenshots/ai-system-detail.webp"
+              alt="A Procela AI system detail page — a governed model card for the Asset Sensitivity Classifier showing its risk tier, lifecycle, certification, intended use, limitations, and owner."
+            />
+          </div>
+
+          <div className="card-grid">
+            {AI_GOVERNANCE.map((a) => (
+              <div className="card" key={a.kicker}>
+                <span className="card-kicker">{a.kicker}</span>
+                <h3>{a.title}</h3>
+                <p>{a.body}</p>
+              </div>
+            ))}
+          </div>
         </div>
       </section>
 
