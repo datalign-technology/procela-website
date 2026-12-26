@@ -280,6 +280,17 @@ export default function Home() {
               <p>Trace any asset across every system.</p>
             </div>
 
+            <div className="bento-card">
+              <div className="bento-icon">
+                <Icon name="orchestration" size={22} />
+              </div>
+              <h3>Govern your AI systems</h3>
+              <p>
+                Register models and agents, tier EU AI Act risk, and map NIST AI RMF
+                &amp; ISO 42001 coverage.
+              </p>
+            </div>
+
             <div className="bento-card span2">
               <div className="bento-icon">
                 <Icon name="stewardship" size={22} />
