@@ -144,6 +144,29 @@ const AUTONOMY = [
   },
 ];
 
+const AGENT_EXECUTION = [
+  {
+    kicker: "Perform governance work",
+    title: "An agent drafts, a reviewer approves",
+    body: "Hand an agent a governance activity or task and it assembles the context, drafts the work product — a policy, a standard, a classification rationale — and routes it through review. Approve it to promote the draft to a governed Document. Nothing is published until a human signs off.",
+  },
+  {
+    kicker: "Operational execution",
+    title: "Advisory analysis, opt-in and off by default",
+    body: "Switch on operational agent execution and an agent can work a step outside the governance value stream — producing an advisory analysis (summary, analysis, recommendations, assumptions), never a real action. Approve it to land an actionable governance Task on the step's responsible owner.",
+  },
+  {
+    kicker: "Suggested mappings",
+    title: "Wire data to the steps that use it",
+    body: "On an activity's inputs and outputs, an agent suggests which catalogued data assets the step consumes or produces, each with a rationale. Confirm one and Procela creates a real, AI-stamped mapping — it never invents a catalog asset.",
+  },
+  {
+    kicker: "Always under control",
+    title: "Gated, metadata-only, audited",
+    body: "Every agent run is AI-gated and human-in-the-loop, sees metadata only, and is written to the tamper-evident audit log. On-prem and air-gapped deployments can keep agent execution off entirely.",
+  },
+];
+
 const MCP_SAFEGUARDS = [
   {
     kicker: "Read-first",
@@ -388,12 +411,36 @@ export default function PlatformPage() {
             Every steward, owner, and agent in Procela is a &ldquo;principal&rdquo; with a
             defined scope of authority. A three-tier model describes how human and AI
             actors share that authority — from advising, to preparing changes, to
-            approving them. Procela&apos;s AI today is assistive and review-gated:
-            it suggests classifications, owners, and domains, and a human approves
-            before anything is applied.
+            approving them. Procela&apos;s agents don&apos;t just suggest: they perform
+            governance work — drafting work products, proposing mappings, running
+            operational analyses — and every result is routed for human review before
+            it counts.
           </p>
           <div className="card-grid">
             {AUTONOMY.map((a) => (
+              <div className="card" key={a.kicker}>
+                <span className="card-kicker">{a.kicker}</span>
+                <h3>{a.title}</h3>
+                <p>{a.body}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <hr className="divider" />
+
+      <section className="section" id="agent-execution">
+        <div className="section-inner">
+          <span className="eyebrow">Agent execution</span>
+          <h2 className="section-title">Agents that do governance work — then route it for review</h2>
+          <p className="section-body">
+            Beyond answering questions, Procela&apos;s agents perform real governance
+            work on the steps you assign them — always as a draft or a recommendation
+            a human approves, never an unreviewed change.
+          </p>
+          <div className="card-grid">
+            {AGENT_EXECUTION.map((a) => (
               <div className="card" key={a.kicker}>
                 <span className="card-kicker">{a.kicker}</span>
                 <h3>{a.title}</h3>
