@@ -1737,6 +1737,12 @@ code.cmd {
   .product-row.reverse .product-copy {
     order: 0;
   }
+  /* Let product screenshots break out of the section gutter on phones so the
+     dense app UI is easier to read inline (and still tap-to-enlarge). */
+  .product-row .browser {
+    margin-left: -1.5rem;
+    margin-right: -1.5rem;
+  }
   .hero-shot {
     padding: 0 1rem;
   }
